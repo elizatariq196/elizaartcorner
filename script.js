@@ -21,7 +21,7 @@ const paintings = [
         image: "a-little-further.jpg",
         size: "18 × 24 in",
         medium: "Acrylic",
-        price: "$420",
+        price: "$480",
         status: "Available"
     },
     {
@@ -29,7 +29,7 @@ const paintings = [
         image: "the-long-evening.jpg",
         size: "18 × 24 in",
         medium: "Acrylic",
-        price: "$380",
+        price: "$480",
         status: "Available"
     },
     {
@@ -45,7 +45,7 @@ const paintings = [
         image: "the-last-refuge.jpg",
         size: "18 × 24 in",
         medium: "Acrylic",
-        price: "$300",
+        price: "$450",
         status: "Sold"
     },
     {
